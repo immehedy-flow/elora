@@ -1,0 +1,75 @@
+{
+  "version": 2,
+  "skills": {
+    "building-components": {
+      "source": "vercel/components.build",
+      "commit": "0861fbcfe4f78c50eaafc202f5fb7661d641ddff",
+      "sourceType": "github",
+      "skillPath": "skills/building-components/SKILL.md",
+      "computedHash": "16fd7cdf98f3d4d85ccb987407d9963a054ea4f65c4ae45bd38fa6e567820f5e"
+    },
+    "design-system-tokens": {
+      "source": "yonatangross/orchestkit",
+      "commit": "dac0570944412156c022764f0af3a1ee7d7060d1",
+      "sourceType": "github",
+      "skillPath": "plugins/ork/skills/design-system-tokens/SKILL.md",
+      "computedHash": "2129338b63d714566b31dad89e3d848472d2080fd652d29339646e3116d5902c"
+    },
+    "oklch-skill": {
+      "source": "jakubkrehel/oklch-skill",
+      "commit": "0e81f040e16d48fcc61d3e1b7ea548542371321f",
+      "sourceType": "github",
+      "skillPath": "skills/oklch-skill/SKILL.md",
+      "computedHash": "b182e7e02a3411268cdd8fb9cea6839062c6673ef6ec1adcdd3e5e66554a63ef"
+    },
+    "responsive-patterns": {
+      "source": "yonatangross/orchestkit",
+      "commit": "dac0570944412156c022764f0af3a1ee7d7060d1",
+      "sourceType": "github",
+      "skillPath": "plugins/ork-extras/skills/responsive-patterns/SKILL.md",
+      "computedHash": "e01136fb1f94c30cab3978558cd90c1704833b385ce311ab40605d5d7bd48b0b"
+    },
+    "tailwind-design-system": {
+      "source": "wshobson/agents",
+      "commit": "c96b5f6552dba32e4492307493ee613581430715",
+      "sourceType": "github",
+      "skillPath": "plugins/frontend-mobile-development/skills/tailwind-design-system/SKILL.md",
+      "computedHash": "c807f0c9619e8c389879f55846c2e395956f1073ab6d01a93fbb30b340015ab1"
+    },
+    "typescript-advanced-types": {
+      "source": "wshobson/agents",
+      "commit": "c96b5f6552dba32e4492307493ee613581430715",
+      "sourceType": "github",
+      "skillPath": "plugins/javascript-typescript/skills/typescript-advanced-types/SKILL.md",
+      "computedHash": "34c5b3863fde1fc85981ac583ecaf0140471b374d0b7002ac5bc0bea2cf38b24"
+    },
+    "vite": {
+      "source": "antfu/skills",
+      "commit": "4a6bb39e7b45e26402eb215393c51ccf5df1ca4c",
+      "sourceType": "github",
+      "skillPath": "skills/vite/SKILL.md",
+      "computedHash": "db9eea82d8bf6ce0f60a4a1d94a626c718df7d97160b5f1d5b150647e0c401b3"
+    },
+    "vitest": {
+      "source": "antfu/skills",
+      "commit": "4a6bb39e7b45e26402eb215393c51ccf5df1ca4c",
+      "sourceType": "github",
+      "skillPath": "skills/vitest/SKILL.md",
+      "computedHash": "bd95e41d66d76da9008893c9bc48c30f0a68f352cd2b00017767f5e4c129501d"
+    },
+    "web-design-guidelines": {
+      "source": "vercel-labs/agent-skills",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "sourceType": "github",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71"
+    },
+    "zustand-patterns": {
+      "source": "yonatangross/orchestkit",
+      "commit": "dac0570944412156c022764f0af3a1ee7d7060d1",
+      "sourceType": "github",
+      "skillPath": "plugins/ork-extras/skills/zustand-patterns/SKILL.md",
+      "computedHash": "616aac6884790578ec91ef7dca17859832949411883474ef32dcbd010d4aa7de"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+/*
+ * Scoped isolation for the user's generated brand preview canvas.
+ * Prevents Elora chrome typography, colors, or box styles from leaking in.
+ */
+[data-elora-preview] {
+  container-type: inline-size;
+  container-name: elora-preview;
+  background-color: var(--color-bg-canvas);
+  color: var(--color-text-primary);
+  font-family: var(--font-body, system-ui, sans-serif);
+  font-size: var(--text-body, var(--text-base, 1rem));
+  font-weight: var(--weight-body, 400);
+  line-height: var(--leading-body, 1.6);
+  letter-spacing: var(--tracking-body, 0em);
+  overflow-x: hidden;
+}
+
+[data-elora-preview] *,
+[data-elora-preview] *::before,
+[data-elora-preview] *::after {
+  box-sizing: border-box;
+  border-color: var(--color-border-subtle);
+}
+
+/* Container-query responsive grids tied to preview frame width (375 / 768 / 1280) */
+.elora-cq-grid-2,
+.elora-cq-grid-3,
+.elora-cq-grid-4,
+.elora-cq-sidebar {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.elora-cq-hide-sm {
+  display: none;
+}
+
+@container elora-preview (min-width: 600px) {
+  .elora-cq-grid-2,
+  .elora-cq-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .elora-cq-hide-sm {
+    display: flex;
+  }
+}
+
+@container elora-preview (min-width: 720px) {
+  .elora-cq-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .elora-cq-sidebar {
+    grid-template-columns: 200px minmax(0, 1fr);
+  }
+}
+
+@container elora-preview (min-width: 960px) {
+  .elora-cq-grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

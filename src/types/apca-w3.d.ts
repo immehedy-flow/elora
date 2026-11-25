@@ -1,0 +1,10 @@
+declare module 'apca-w3' {
+  export function APCAcontrast(txtY: number, bgY: number, places?: number): number;
+  export function sRGBtoY(rgb: readonly [number, number, number]): number;
+  export function calcAPCA(
+    textColor: string,
+    bgColor: string,
+    places?: number,
+    round?: boolean,
+  ): number;
+}

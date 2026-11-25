@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+/*
+ * Elora App Chrome Theme (--elora-*)
+ * Strictly achromatic (chroma: 0) grayscale tokens so app chrome never
+ * distorts perception of the user's brand colors.
+ */
+:root,
+[data-elora-theme="dark"] {
+  --elora-bg-canvas: #0A0A0A;
+  --elora-bg-panel: #121212;
+  --elora-bg-surface: #1B1B1B;
+  --elora-bg-hover: #242424;
+  --elora-bg-active: #2E2E2E;
+  --elora-bg-input-focus: #2A2A2A;
+  --elora-border-subtle: #2E2E2E;
+  --elora-border-strong: #4D4D4D;
+  --elora-text-primary: #F7F7F7;
+  --elora-text-secondary: #B5B5B5;
+  --elora-text-muted: #8C8C8C;
+  --elora-btn-primary-bg: #F5F5F5;
+  --elora-btn-primary-fg: #0A0A0A;
+
+  --elora-font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --elora-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --elora-radius-control: 6px;
+  --elora-radius-panel: 8px;
+
+  color-scheme: dark;
+}
+
+[data-elora-theme="light"] {
+  --elora-bg-canvas: #FAFAFA;
+  --elora-bg-panel: #FFFFFF;
+  --elora-bg-surface: #F2F2F2;
+  --elora-bg-hover: #E8E8E8;
+  --elora-bg-active: #DFDFDF;
+  --elora-bg-input-focus: #FFFFFF;
+  --elora-border-subtle: #E2E2E2;
+  --elora-border-strong: #BDBDBD;
+  --elora-text-primary: #111111;
+  --elora-text-secondary: #595959;
+  --elora-text-muted: #767676;
+  --elora-btn-primary-bg: #111111;
+  --elora-btn-primary-fg: #FAFAFA;
+
+  color-scheme: light;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--elora-bg-canvas);
+    color: var(--elora-text-primary);
+    font-family: var(--elora-font-sans);
+    font-size: 13px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    box-sizing: border-box;
+    border-color: var(--elora-border-subtle);
+  }
+}
+
+.elora-mono {
+  font-family: var(--elora-font-mono);
+}
+
+.elora-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp monochrome scrollbars for dense Linear-style panels */
+.elora-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.elora-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.elora-scroll::-webkit-scrollbar-thumb {
+  background: var(--elora-border-subtle);
+  border-radius: 9999px;
+}
+
+.elora-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--elora-border-strong);
+}
+
+/* Achromatic keyboard focus ring */
+.elora-focus-ring:focus-visible {
+  outline: 1px solid var(--elora-border-strong);
+  outline-offset: 1px;
+}
